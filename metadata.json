@@ -1,0 +1,15 @@
+{
+    "uuid": "simple-timer@stefanhellings",
+    "version": 1,
+    "name": "Simple Timer",
+    "description": "A simple timer",
+    "shell-version": [
+        "45",
+        "46",
+        "47",
+        "48",
+        "49"
+    ],
+    "url": "",
+    "settings-schema": "org.gnome.shell.extensions.simple_timer"
+}
